@@ -81,3 +81,8 @@ The dataset consists of the following columns:
 
 ![image](https://github.com/user-attachments/assets/f6c325d0-ba35-496d-858c-07293156f37f)
 ![image](https://github.com/user-attachments/assets/8340369a-a699-4d32-9c5a-2a8b78c73c1d)
+
+---
+
+## 📥 Getting the data
+The data files are not included in this repo. Download `Train.csv` and `Test.csv` from the [Analytics Vidhya Big Mart Sales practice problem](https://www.analyticsvidhya.com/datahack/contest/practice-problem-big-mart-sales-iii/) and put them next to the notebook.

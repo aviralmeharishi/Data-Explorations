@@ -54,7 +54,7 @@ This project explores and analyzes resume data to uncover insights and prepare t
 ```bash
 .
 ├── Resume Data Analysis.ipynb        # Main notebook with EDA
-├── resume_data.csv         # Dataset 
+├── resume_dataset_raw.csv  # Dataset 
 ├── Data Description                # Have Some Flavour of Data
 └── README.md               # Project overview and documentation
 

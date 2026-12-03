@@ -1,4 +1,4 @@
 ## ⚠️ Disclaimer
-This Excel file is part of my project in **Great Learning**. All credentials and sensitive data have been handled securely. 
-The dataset is used for **educational and analytical purposes only**. Unauthorized distribution or use is strictly prohibited.
-The Dataset is present in Zip file that is attached in the repo as the file is very long
+This case study is part of my **Great Learning** course. The dataset is used for learning and analysis only.
+
+The data (`ZomatoRestaurantsIndia.csv.gz`, about 2.1 lakh rows) is kept compressed because the plain CSV is over 100 MB. pandas reads the `.gz` file directly, so there's no need to unzip it.
