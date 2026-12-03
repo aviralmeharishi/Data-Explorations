@@ -1,0 +1,15 @@
+## ⚠️ Disclaimer: Read Before You Read the Maps
+---
+- **Numbers, not opinions.** This notebook visualises how India voted in the 2024 Lok Sabha election. It does not judge who should have won, and it takes no side.
+---
+- **Data cut-off.** The results are the final tally of the 2024 General Election (counting day: 4 June 2024). The data was compiled on **3 December 2026**. Nothing that happened after counting day is reflected here: no by-elections, no resignations, no changes of party.
+---
+- Seat counts come from the Election Commission of India: https://results.eci.gov.in/PcResultGenJune2024/
+- For seven states and UTs (Tamil Nadu, Meghalaya, Mizoram, Nagaland, Chandigarh, Lakshadweep and Ladakh), the ECI pages could not be read directly. Their figures were taken from ECI results and reliable news reports, and cross-checked against the 543-seat total.
+- State boundaries follow the official map of India published by the Government of India.
+---
+- **A note on alliances.** ECI reports results by party, not by alliance. The NDA / INDIA / Others grouping is a manual classification based on how the media tallied the 2024 blocs, with independents counted as Others. Sources differ slightly (for example, NDA 292 versus 293), so treat the alliance totals as a reasonable reading, not an official figure. The grouping can be changed in the notebook.
+---
+- **How to read the maps.** Inside each state, the area is divided in proportion to the seats won. This is a way to show shares, not a geographic result. It does not mean a party won that part of the state.
+---
+- **Purpose.** This work is for analysis and visualisation only. It carries no political agenda, and no support or opposition to any party, alliance or leader should be read into it.
