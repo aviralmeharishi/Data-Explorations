@@ -2,7 +2,7 @@
 
 # 🔍 Exploratory Data Analysis
 
-**15 real datasets, from election results to Sachin's centuries. Each one is cleaned, questioned, charted and boiled down to findings you can act on.**
+### 15 real datasets → clean → question → chart → findings in plain words
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
@@ -15,77 +15,137 @@
 
 ---
 
-## ⭐ Start here
+## ⭐ Featured: Lok Sabha 2024 Seat Maps
+
+<a href="Lok%20Sabha%202024%20Seat%20Maps"><img src="Lok%20Sabha%202024%20Seat%20Maps/assets/india_party_map.png" alt="Lok Sabha 2024: leading party in every state and UT"></a>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="25%"><h3>543</h3><sub>seats, checked state by state</sub></td>
+<td align="center" width="25%"><h3>74</h3><sub>maps drawn</sub></td>
+<td align="center" width="25%"><h3>293 vs 234</h3><sub>NDA vs INDIA</sub></td>
+<td align="center" width="25%"><h3>240</h3><sub>BJP seats, short of 272 on its own</sub></td>
+</tr>
+</table>
 
-### 🗳️ [Lok Sabha 2024 Seat Maps](Lok%20Sabha%202024%20Seat%20Maps)
-Scraped the Election Commission's results into SQLite, checked that every state adds up to 543, and drew **74 maps**: one per state and UT, plus national views by party and by alliance.
+Scraped the Election Commission's results, stored them in SQLite, stopped the run if any state didn't add up, then drew a seat map for every state and UT. **[See the project →](Lok%20Sabha%202024%20Seat%20Maps)**
 
-`web scraping` `SQLite` `geo maps` `data quality checks`
+---
+
+## 🗂️ All projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="Sachin%20Tendulkar%20Centuries"><img src="assets/gallery/sachin.png" alt="Sachin Tendulkar Centuries"></a>
+
+**🏏 [Sachin Tendulkar Centuries](Sachin%20Tendulkar%20Centuries)**<br>
+<sub>All 100 hundreds: 51 in Tests and 49 in ODIs. Australia conceded the most (20), and India won 53 of those games.</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+<a href="Depression"><img src="assets/gallery/depression.png" alt="What Goes With Depression?"></a>
 
-<a href="Lok%20Sabha%202024%20Seat%20Maps"><img src="Lok%20Sabha%202024%20Seat%20Maps/assets/india_party_map.png" alt="Lok Sabha 2024 map"></a>
+**🧠 [What Goes With Depression?](Depression)**<br>
+<sub>Half the students report depression, compared with 1 in 10 working people. As academic pressure rises, the rate climbs from 17% to 85%.</sub>
+
+</td>
+<td width="33%" valign="top">
+<a href="Customer%20Churn%20Case%20Study"><img src="assets/gallery/churn.png" alt="Customer Churn"></a>
+
+**🏦 [Customer Churn](Customer%20Churn%20Case%20Study)**<br>
+<sub>20% of 10,000 bank customers left. In Germany it was 32%, and among customers with 3 or more products it was over 80%.</sub>
 
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="33%" valign="top">
+<a href="Placement%20Data%20Analysis"><img src="assets/gallery/placement.png" alt="Placement Data"></a>
 
-### 🏏 [Sachin Tendulkar: 100 Centuries](Sachin%20Tendulkar%20Centuries)
-All 100 international hundreds (51 in Tests, 49 in ODIs): who he scored them against, where, and how often India won. Australia conceded the most, 20.
-
-`sports analytics` `pandas` `seaborn`
+**🎓 [Placement Data](Placement%20Data%20Analysis)**<br>
+<sub>Placement training lifts the placement rate from 16% to 52%. With a CGPA above 8, 70% of students get placed.</sub>
 
 </td>
-<td valign="top">
+<td width="33%" valign="top">
+<a href="Salary%20Analysis"><img src="assets/gallery/salary.png" alt="Data Science Salaries"></a>
 
-### 🧠 [What Goes With Depression?](Depression)
-A survey of 2,556 people. Half the students report depression, compared with 1 in 10 working people. Among students, the rate climbs from 17% to 85% as academic pressure rises.
+**💼 [Data Science Salaries](Salary%20Analysis)**<br>
+<sub>Median pay rises from $57K at entry level to $136K at senior level and $171K for executives.</sub>
 
-`hypothesis testing` `feature engineering` `mental health`
+</td>
+<td width="33%" valign="top">
+<a href="Black%20Friday%20Sales"><img src="assets/gallery/black_friday.png" alt="Black Friday Sales"></a>
+
+**🛍️ [Black Friday Sales](Black%20Friday%20Sales)**<br>
+<sub>5.5 lakh purchases. Men account for 77% of the spend, and 26–35 year olds for 40%.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="Mohkart%20Sales"><img src="assets/gallery/mohkart.png" alt="MohKart Segmentation"></a>
+
+**🛒 [MohKart Segmentation](Mohkart%20Sales)**<br>
+<sub>1 lakh e-commerce orders from 49 cities, split into customer segments with hierarchical clustering.</sub>
+
+</td>
+<td width="33%" valign="top">
+<a href="Zomato%20Case%20Study"><img src="assets/gallery/zomato.png" alt="Zomato Restaurants"></a>
+
+**🍽️ [Zomato Restaurants](Zomato%20Case%20Study)**<br>
+<sub>55,000+ restaurants in 98 cities. Bangalore has the most, and North Indian is the most common cuisine.</sub>
+
+</td>
+<td width="33%" valign="top">
+<a href="Chocolate%20Sales"><img src="assets/gallery/chocolate.png" alt="Chocolate Sales"></a>
+
+**🍫 [Chocolate Sales](Chocolate%20Sales)**<br>
+<sub>$6.2M in sales across 6 countries. Australia leads, and every country is within about $0.2M of it.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="Lifestyle%20Analysis"><img src="assets/gallery/lifestyle.png" alt="Lifestyle and Obesity"></a>
+
+**🥗 [Lifestyle and Obesity](Lifestyle%20Analysis)**<br>
+<sub>10,310 records of eating and exercise habits against obesity level, queried in MySQL and charted habit by habit.</sub>
+
+</td>
+<td width="33%" valign="top">
+<a href="Cereals%20Analysis"><img src="assets/gallery/cereals.png" alt="Cereals"></a>
+
+**🥣 [Cereals](Cereals%20Analysis)**<br>
+<sub>Sugar pulls a cereal's rating down the most (−0.76), and fibre lifts it the most (+0.58).</sub>
+
+</td>
+<td width="33%" valign="top">
+<a href="Resume%20Data%20Analysis"><img src="assets/gallery/resume.png" alt="Resume Analysis"></a>
+
+**📄 [Resume Analysis](Resume%20Data%20Analysis)**<br>
+<sub>12,345 resumes: which skills show up most, and how education relates to the job-fit score.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="Big%20Mart%20Sales"><img src="assets/gallery/big_mart.png" alt="Big Mart Sales"></a>
+
+**🏪 [Big Mart Sales](Big%20Mart%20Sales)**<br>
+<sub>Which items and outlet types drive sales, with t-tests and chi-square tests on the drivers.</sub>
+
+</td>
+<td width="33%" valign="top">
+<a href="Appliance%20Shipments%20Forecasting"><img src="assets/gallery/appliance.png" alt="Appliance Shipments"></a>
+
+**📈 [Appliance Shipments](Appliance%20Shipments%20Forecasting)**<br>
+<sub>A quarterly time series split into a rising trend, a Q2 peak every year, and noise.</sub>
 
 </td>
 </tr>
 </table>
 
-## 📂 All projects
-
-### 🛒 Business and sales
-
-| Project | The headline | Highlights |
-|---|---|---|
-| [**Customer Churn**](Customer%20Churn%20Case%20Study) | 20% of 10,000 bank customers left. In Germany it's 32%, and among customers with 3 or more products it's over 80%. | churn drivers, segment comparison |
-| [**Black Friday Sales**](Black%20Friday%20Sales) | 5.5 lakh purchases by 5,891 shoppers. Men account for 77% of the spend, and the 26–35 age group for 40%. | big data with pandas, customer profiling |
-| [**MohKart Customer Segmentation**](Mohkart%20Sales) | 1 lakh e-commerce orders across 49 cities, grouped into customer segments with hierarchical clustering. | Ward linkage, dendrograms |
-| [**Zomato Restaurants**](Zomato%20Case%20Study) | 55,000+ restaurants in 98 cities. Bangalore has the most, and North Indian is the most common cuisine. | 2 lakh+ rows, ratings vs cost |
-| [**Chocolate Sales**](Chocolate%20Sales) | $6.2 million of sales across 6 countries. Australia leads, and the gap between countries is small. | money parsing, salesperson ranking |
-| [**Big Mart Sales**](Big%20Mart%20Sales) | Which item and outlet features drive sales across 10 stores. | missing values, t-test and chi-square |
-
-### 👩‍💼 People and careers
-
-| Project | The headline | Highlights |
-|---|---|---|
-| [**Placement Data**](Placement%20Data%20Analysis) | 10,000 students. Placement training lifts the placement rate from 16% to 52%, and a CGPA above 8 means 70% get placed. | what drives placement |
-| [**Data Science Salaries**](Salary%20Analysis) | Median pay went from $76K (2020) to $120K (2022). Fully remote roles pay more than hybrid ones. | experience level, remote work, company size |
-| [**Resume Analysis**](Resume%20Data%20Analysis) | 12,345 resumes: skill counts and job-fit scores, laying the groundwork for a resume scorer. | text parsing, skill counts |
-
-### 🍎 Health and food
-
-| Project | The headline | Highlights |
-|---|---|---|
-| [**Lifestyle and Obesity**](Lifestyle%20Analysis) | 10,310 records of eating and exercise habits against obesity level, with SQL queries in MySQL. | SQL + pandas, habit-by-habit comparison |
-| [**Cereals**](Cereals%20Analysis) | Sugar is the biggest drag on a cereal's rating (correlation −0.76), and fibre is the biggest boost (+0.58). | correlations, t-tests |
-
-### 📈 Time series
-
-| Project | The headline | Highlights |
-|---|---|---|
-| [**Appliance Shipments**](Appliance%20Shipments%20Forecasting) | Quarterly shipments with a rising trend and a Q2 peak every year. | seasonal decomposition |
+---
 
 ## 🧰 How each project is built
 
@@ -98,7 +158,7 @@ flowchart LR
     E --> F[Findings<br/>in plain words]
 ```
 
-Each folder has its own README with the findings, the notebook and the data, so you can open any one on its own.
+Every folder is self-contained: a README with the findings, the notebook, and the data.
 
 ## 🚀 Run any project
 
@@ -109,12 +169,12 @@ pip install pandas numpy matplotlib seaborn scipy scikit-learn statsmodels
 jupyter notebook
 ```
 
-Open a folder and run its notebook. The data sits next to it (Big Mart's README says where to download its data).
+Open any folder and run its notebook. The data sits next to it, except Big Mart, whose README says where to download the data.
 
 ---
 
 <div align="center">
 
-Made by <a href="https://github.com/aviralmeharishi">Aviral Meharishi</a> · Also see my <a href="https://github.com/aviralmeharishi/sql">SQL case studies</a> and <a href="https://github.com/aviralmeharishi/machine-learning">ML projects</a>
+Made by <a href="https://github.com/aviralmeharishi">Aviral Meharishi</a> · More: <a href="https://github.com/aviralmeharishi/sql">SQL case studies</a> · <a href="https://github.com/aviralmeharishi/machine-learning">ML projects</a>
 
 </div>
