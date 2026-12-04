@@ -37,21 +37,21 @@ Scraped the Election Commission's results, stored them in SQLite, stopped the ru
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="Sachin%20Tendulkar%20Centuries"><img src="assets/gallery/sachin.png" alt="Sachin Tendulkar Centuries"></a>
+<a href="Sachin%20Tendulkar%20Centuries"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/sachin_dark.png"><img src="assets/gallery/sachin.png" alt="Sachin Tendulkar Centuries"></picture></a>
 
 **🏏 [Sachin Tendulkar Centuries](Sachin%20Tendulkar%20Centuries)**<br>
 <sub>All 100 hundreds: 51 in Tests and 49 in ODIs. Australia conceded the most (20), and India won 53 of those games.</sub>
 
 </td>
 <td width="33%" valign="top">
-<a href="Depression"><img src="assets/gallery/depression.png" alt="What Goes With Depression?"></a>
+<a href="Depression"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/depression_dark.png"><img src="assets/gallery/depression.png" alt="What Goes With Depression?"></picture></a>
 
 **🧠 [What Goes With Depression?](Depression)**<br>
 <sub>Half the students report depression, compared with 1 in 10 working people. As academic pressure rises, the rate climbs from 17% to 85%.</sub>
 
 </td>
 <td width="33%" valign="top">
-<a href="Customer%20Churn%20Case%20Study"><img src="assets/gallery/churn.png" alt="Customer Churn"></a>
+<a href="Customer%20Churn%20Case%20Study"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/churn_dark.png"><img src="assets/gallery/churn.png" alt="Customer Churn"></picture></a>
 
 **🏦 [Customer Churn](Customer%20Churn%20Case%20Study)**<br>
 <sub>20% of 10,000 bank customers left. In Germany it was 32%, and among customers with 3 or more products it was over 80%.</sub>
@@ -60,21 +60,21 @@ Scraped the Election Commission's results, stored them in SQLite, stopped the ru
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="Placement%20Data%20Analysis"><img src="assets/gallery/placement.png" alt="Placement Data"></a>
+<a href="Placement%20Data%20Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/placement_dark.png"><img src="assets/gallery/placement.png" alt="Placement Data"></picture></a>
 
 **🎓 [Placement Data](Placement%20Data%20Analysis)**<br>
 <sub>Placement training lifts the placement rate from 16% to 52%. With a CGPA above 8, 70% of students get placed.</sub>
 
 </td>
 <td width="33%" valign="top">
-<a href="Salary%20Analysis"><img src="assets/gallery/salary.png" alt="Data Science Salaries"></a>
+<a href="Salary%20Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/salary_dark.png"><img src="assets/gallery/salary.png" alt="Data Science Salaries"></picture></a>
 
 **💼 [Data Science Salaries](Salary%20Analysis)**<br>
 <sub>Median pay rises from $57K at entry level to $136K at senior level and $171K for executives.</sub>
 
 </td>
 <td width="33%" valign="top">
-<a href="Black%20Friday%20Sales"><img src="assets/gallery/black_friday.png" alt="Black Friday Sales"></a>
+<a href="Black%20Friday%20Sales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/black_friday_dark.png"><img src="assets/gallery/black_friday.png" alt="Black Friday Sales"></picture></a>
 
 **🛍️ [Black Friday Sales](Black%20Friday%20Sales)**<br>
 <sub>5.5 lakh purchases. Men account for 77% of the spend, and 26–35 year olds for 40%.</sub>
@@ -83,21 +83,21 @@ Scraped the Election Commission's results, stored them in SQLite, stopped the ru
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="Mohkart%20Sales"><img src="assets/gallery/mohkart.png" alt="MohKart Segmentation"></a>
+<a href="Mohkart%20Sales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/mohkart_dark.png"><img src="assets/gallery/mohkart.png" alt="MohKart Segmentation"></picture></a>
 
 **🛒 [MohKart Segmentation](Mohkart%20Sales)**<br>
 <sub>1 lakh e-commerce orders from 49 cities, split into customer segments with hierarchical clustering.</sub>
 
 </td>
 <td width="33%" valign="top">
-<a href="Zomato%20Case%20Study"><img src="assets/gallery/zomato.png" alt="Zomato Restaurants"></a>
+<a href="Zomato%20Case%20Study"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/zomato_dark.png"><img src="assets/gallery/zomato.png" alt="Zomato Restaurants"></picture></a>
 
 **🍽️ [Zomato Restaurants](Zomato%20Case%20Study)**<br>
 <sub>55,000+ restaurants in 98 cities. Bangalore has the most, and North Indian is the most common cuisine.</sub>
 
 </td>
 <td width="33%" valign="top">
-<a href="Chocolate%20Sales"><img src="assets/gallery/chocolate.png" alt="Chocolate Sales"></a>
+<a href="Chocolate%20Sales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/chocolate_dark.png"><img src="assets/gallery/chocolate.png" alt="Chocolate Sales"></picture></a>
 
 **🍫 [Chocolate Sales](Chocolate%20Sales)**<br>
 <sub>$6.2M in sales across 6 countries. Australia leads, and every country is within about $0.2M of it.</sub>
@@ -106,21 +106,21 @@ Scraped the Election Commission's results, stored them in SQLite, stopped the ru
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="Lifestyle%20Analysis"><img src="assets/gallery/lifestyle.png" alt="Lifestyle and Obesity"></a>
+<a href="Lifestyle%20Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/lifestyle_dark.png"><img src="assets/gallery/lifestyle.png" alt="Lifestyle and Obesity"></picture></a>
 
 **🥗 [Lifestyle and Obesity](Lifestyle%20Analysis)**<br>
 <sub>10,310 records of eating and exercise habits against obesity level, queried in MySQL and charted habit by habit.</sub>
 
 </td>
 <td width="33%" valign="top">
-<a href="Cereals%20Analysis"><img src="assets/gallery/cereals.png" alt="Cereals"></a>
+<a href="Cereals%20Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/cereals_dark.png"><img src="assets/gallery/cereals.png" alt="Cereals"></picture></a>
 
 **🥣 [Cereals](Cereals%20Analysis)**<br>
 <sub>Sugar pulls a cereal's rating down the most (−0.76), and fibre lifts it the most (+0.58).</sub>
 
 </td>
 <td width="33%" valign="top">
-<a href="Resume%20Data%20Analysis"><img src="assets/gallery/resume.png" alt="Resume Analysis"></a>
+<a href="Resume%20Data%20Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/resume_dark.png"><img src="assets/gallery/resume.png" alt="Resume Analysis"></picture></a>
 
 **📄 [Resume Analysis](Resume%20Data%20Analysis)**<br>
 <sub>12,345 resumes: which skills show up most, and how education relates to the job-fit score.</sub>
@@ -129,14 +129,14 @@ Scraped the Election Commission's results, stored them in SQLite, stopped the ru
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="Big%20Mart%20Sales"><img src="assets/gallery/big_mart.png" alt="Big Mart Sales"></a>
+<a href="Big%20Mart%20Sales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/big_mart_dark.png"><img src="assets/gallery/big_mart.png" alt="Big Mart Sales"></picture></a>
 
 **🏪 [Big Mart Sales](Big%20Mart%20Sales)**<br>
 <sub>Which items and outlet types drive sales, with t-tests and chi-square tests on the drivers.</sub>
 
 </td>
 <td width="33%" valign="top">
-<a href="Appliance%20Shipments%20Forecasting"><img src="assets/gallery/appliance.png" alt="Appliance Shipments"></a>
+<a href="Appliance%20Shipments%20Forecasting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/appliance_dark.png"><img src="assets/gallery/appliance.png" alt="Appliance Shipments"></picture></a>
 
 **📈 [Appliance Shipments](Appliance%20Shipments%20Forecasting)**<br>
 <sub>A quarterly time series split into a rising trend, a Q2 peak every year, and noise.</sub>
