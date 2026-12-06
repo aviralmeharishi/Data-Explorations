@@ -165,7 +165,7 @@ Every folder is self-contained: a README with the findings, the notebook, and th
 ```bash
 git clone https://github.com/aviralmeharishi/eda.git
 cd eda
-pip install pandas numpy matplotlib seaborn scipy scikit-learn statsmodels
+pip install -r requirements.txt
 jupyter notebook
 ```
 

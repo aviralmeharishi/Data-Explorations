@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+statsmodels
+nltk
+wordcloud
+yellowbrick
+lightgbm
+requests
+beautifulsoup4
+pymysql
+sqlalchemy
+jupyter
