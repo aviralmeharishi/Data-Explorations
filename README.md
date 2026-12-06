@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔍 Exploratory Data Analysis
+# 🔍 Data Explorations
 
 ### 15 real datasets → clean → question → chart → findings in plain words
 
@@ -163,8 +163,8 @@ Every folder is self-contained: a README with the findings, the notebook, and th
 ## 🚀 Run any project
 
 ```bash
-git clone https://github.com/aviralmeharishi/eda.git
-cd eda
+git clone https://github.com/aviralmeharishi/Data-Explorations.git
+cd Data-Explorations
 pip install -r requirements.txt
 jupyter notebook
 ```
