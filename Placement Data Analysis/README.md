@@ -4,7 +4,7 @@ This repository contains a dataset that includes information about students' aca
 
 ## Dataset Overview
 
-The dataset includes the following features:
+The dataset includes the following features (value ranges are in [Data Description.md](Data%20Description.md)):
 
 | Feature                    | Description                                                                                      | Emoticon    |
 |----------------------------|--------------------------------------------------------------------------------------------------|-------------|
