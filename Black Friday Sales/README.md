@@ -9,7 +9,7 @@ This project involves an in-depth **Exploratory Data Analysis (EDA)** on a datas
 
 ## 📂 Dataset Description  
 
-The dataset consists of multiple features related to customers and their purchasing behaviors. Below is the description of each column:  
+The dataset consists of multiple features related to customers and their purchasing behaviors. Below is the description of each column (a fuller version with value ranges is in [Data Description.md](Data%20Description.md)):  
 
 | Column Name  | Description  |
 |-------------|-------------|
