@@ -7,16 +7,16 @@
   - Date : Date on which Sachin scored the century.
   - Score : Runs scored by Sachin in that innings.
   - Strike Rate : Strike rate at which Sachin scored (calculated as runs per 100 balls).
-  - Type of Match : Indicates the format of the match (Test, ODI, T20).
+  - Type of Match : Indicates the format of the match (ODI or Test, the only two formats in this data).
   - Position : Batting position of Sachin in that innings.
-  - Innings : Innings number (1st or 2nd) played by Sachin.
+  - Innings : Innings number of the match (1 to 4).
   - Dismissed : Indicates whether Sachin was dismissed (Yes) or remained not out (No).
   - Man of the Match : Whether Sachin was awarded Man of the Match for his performance in that match (Yes or No).
   - Captain : Indicates if Sachin was the captain of the team during that match (Yes or No).
   - Against : Name of the opposition team against whom Sachin scored the century.
   - Venue : Name of the cricket ground where the match was played.
   - H/A/N : Indicates if the match was played at Home (India), Away (outside India), or Neutral venue.
-  - Result : Outcome of the match for Sachin's team (Won or Lost).
+  - Result : Outcome of the match for Sachin's team (Won, Lost, Drawn, Tied or No result).
 **This dataset provides valuable insights into Sachin century-scoring performances and can be used for statistical analysis and cricket enthusiasts interested in his career milestones.**
 
 ## 🛠️ Analysis Goals
