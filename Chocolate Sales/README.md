@@ -4,7 +4,7 @@
 This project analyzes chocolate sales across different countries, providing insights into sales performance by salesperson, product type, and shipment volumes. The dataset contains records of sales transactions, including revenue, units shipped, and locations.
 
 ## Dataset Description
-The dataset consists of **1,094 records** with the following columns:
+The dataset consists of **1,094 records** with the following columns (value ranges and cleaning notes are in [Data Description.md](Data%20Description.md)):
 
 | Column Name      | Data Type | Description |
 |-----------------|-----------|-------------|
