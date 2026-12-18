@@ -1,7 +1,7 @@
-# **Disclaimer:**
+# **⚠️ Disclaimer:**
 ---
-> * **Competition Source:** Yeh dataset **Kaggle Playground Series – Season 6, Episode 10 (S6E10)** se liya gaya hai, jiska objective airline passenger satisfaction ko predict karna hai.
+> * **🏆 Competition Source:** This dataset is taken from the **Kaggle Playground Series – Season 6, Episode 10 (S6E10)** competition, with the mission of predicting airline passenger satisfaction. ✈️
 ---
-> * **Synthetic Data:** Yeh ek **synthetically generated** dataset hai — real-world airlines ka raw operational data nahi hai, isliye iske patterns aur anomalies sirf benchmark aur practice ke liye hain.
+> * **🧪 Synthetic Data:** This is a **synthetically generated** dataset—not raw operational data from real-world airlines—so its patterns are meant strictly for benchmarking and practice. 🤖
 ---
-> * **Intended Use:** Isko sirf **learning, experimentation, aur hackathon practice** ke liye use karo; real-world business decisions iske basis par mat lena.
+> * **🎯 Intended Use:** Use it purely for **learning, experimentation, and hackathon practice**; don't base real-world business decisions on it! 🚀
