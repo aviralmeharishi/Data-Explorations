@@ -2,14 +2,14 @@
 
 # 🔍 Data Explorations
 
-### 15 real datasets → clean → question → chart → findings in plain words
+### 17 real datasets → clean → question → chart → findings in plain words
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
-![Projects](https://img.shields.io/badge/projects-15-success)
+![Projects](https://img.shields.io/badge/projects-17-success)
 
 </div>
 
@@ -142,6 +142,24 @@ Scraped the Election Commission's results, stored them in SQLite, stopped the ru
 <sub>A quarterly time series split into a rising trend, a Q2 peak every year, and noise.</sub>
 
 </td>
+<td width="33%" valign="top">
+<a href="Airline%20Satisfaction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/airline_dark.png"><img src="assets/gallery/airline.png" alt="Airline Passenger Satisfaction"></picture></a>
+
+**✈️ [Airline Satisfaction](Airline%20Satisfaction)**<br>
+<sub>699k flights (Kaggle S6E10). Online boarding leads (Cramér's V 0.65); gender barely matters (0.01).</sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="Loan%20Prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/loan_prediction_dark.png"><img src="assets/gallery/loan_prediction.png" alt="Loan Payback EDA"></picture></a>
+
+**💳 [Loan Payback EDA](Loan%20Prediction)**<br>
+<sub>594k loans (Kaggle S5E11). Employment status dominates (Cramér's V 0.66, 92 pp gap in repayment).</sub>
+
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
