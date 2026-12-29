@@ -1,48 +1,44 @@
-# Chocolate Sales Analysis
+<div align="center">
 
-## Overview
-This project analyzes chocolate sales across different countries, providing insights into sales performance by salesperson, product type, and shipment volumes. The dataset contains records of sales transactions, including revenue, units shipped, and locations.
+# 🍫 Chocolate Sales Analysis: EDA
 
-## Dataset Description
-The dataset consists of **1,094 records** with the following columns (value ranges and cleaning notes are in [Data Description.md](Data%20Description.md)):
+**1,094 shipments totaling $6.18M and 177,007 boxes across 6 countries.**
 
-| Column Name      | Data Type | Description |
-|-----------------|-----------|-------------|
-| `Sales Person`  | String    | Name of the salesperson responsible for the sale. |
-| `Country`       | String    | Country where the sale took place. |
-| `Product`       | String    | Type of chocolate product sold. |
-| `Date`          | String    | Date of the sale (format: DD-MMM-YY). |
-| `Amount`        | String    | Revenue generated from the sale (contains `$` symbol). |
-| `Boxes Shipped` | Integer   | Number of boxes shipped. |
-
-## Data Cleaning Steps
-- Convert `Date` column to a proper datetime format.
-- Convert `Amount` column to a numeric format after removing the `$` symbol.
-- Handle any missing or inconsistent data if found.
-
-## Analysis Goals
-- Identify top-performing salespersons and products.
-- Analyze sales trends over time.
-- Compare sales performance across different countries.
-- Assess the correlation between revenue and boxes shipped.
-
-## Tools & Technologies Used
-- **Python (pandas, matplotlib, seaborn)** for data analysis and visualization.
-- **Power BI / Tableau** for interactive dashboarding.
-
-## Future Enhancements
-- Implement machine learning models for sales forecasting.
-- Develop an automated reporting system using Streamlit.
-
-## How to Use
-1. Load the dataset into a Python environment (e.g., Pandas DataFrame).
-2. Perform necessary preprocessing and analysis.
-3. Visualize insights using Power BI or other visualization tools.
+</div>
 
 ---
 
-### Author
-**Aviral Meharishi**  
-GitHub: [aviralmeharishi](https://github.com/aviralmeharishi)  
-Email: aviralmeharishi@gmail.com
+## 🧾 The data
 
+[`Chocolate Sales.csv`](Chocolate%20Sales.csv) — **1,094 transactions × 6 columns** (`Sales Person`, `Country`, `Product`, `Date`, `Amount`, `Boxes Shipped`). Cleaning strips `$` and commas from `Amount` and parses `Date`. See [Data Description.md](Data%20Description.md).
+
+## ✨ Key findings
+
+| Metric | Value |
+| :--- | :--- |
+| Total revenue | **$6.18M** |
+| Total boxes shipped | **177,007** |
+| Top country | **Australia ($1.14M)** — all 6 markets lie within ~$0.19M |
+| Top product | **Smooth Sliky Salty ($350K)**, followed by 50% Dark Bites (**$342K**) |
+| Top salespeople | **Ches Bonnell ($321K)** · **Oby Sorrel ($317K)** · **Madelene Upcott ($316K)** |
+
+## 📊 Charts
+
+### Revenue by country
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/by_country_dark.png"><img src="images/by_country.png" width="88%" alt="Chocolate sales revenue across 6 countries"></picture></p>
+
+Revenue is remarkably balanced across all six markets: **Australia ($1.14M)** leads, while **New Zealand ($0.95M)** sits less than **$0.2M** behind.
+
+### Top 8 products by revenue
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/top_products_dark.png"><img src="images/top_products.png" width="92%" alt="Top 8 chocolate products by total revenue"></picture></p>
+
+## 🚀 Run it
+
+```bash
+pip install -r ../requirements.txt
+jupyter notebook "Chocolate Sales.ipynb"
+```
+
+For all 17 explorations, see the [main README](../README.md).
