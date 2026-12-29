@@ -1,72 +1,39 @@
-# 🥣 Cereals In Depth Analysis
+<div align="center">
 
-![Cereal Bowl Banner](https://img.shields.io/badge/Data%20Science-Cereal%20Analysis-orange?style=for-the-badge&logo=python)
+# 🥣 Breakfast Cereals: Nutrition & Rating EDA
 
-A data-driven deep dive into breakfast cereals, uncovering their nutritional value, sugar levels, and market positioning. This project explores patterns in popular cereals using **EDA, statistical summaries**, and **visualization techniques** to derive health-conscious and market-ready insights.
+**77 cereals analyzed: which nutrients lift consumer ratings and which pull them down?**
 
----
-
-## 📌 Project Highlights
-
-- ✅ Performed Exploratory Data Analysis on cereal nutrition features like **calories**, **sugars**, **fiber**, **rating**, etc.
-- 📊 Created meaningful **comparative visualizations** to assess healthy vs unhealthy cereals.
-- 📌 Identified patterns such as correlation between sugar content and consumer ratings.
-- 🔍 Grouped cereals by **manufacturers** and **types (hot/cold)** for targeted analysis.
+</div>
 
 ---
 
-## 🧠 Key Insights
+## 🧾 The data
 
-- 🥄 **Higher sugar = lower rating**: A negative correlation exists between sugar content and cereal ratings.
-- 💪 **High fiber cereals** tend to receive higher ratings, suggesting health-conscious consumers value fiber.
-- 🏷️ **Manufacturer G** dominates the market with the most cereal entries.
-- 🔥 **Hot cereals** generally have fewer entries and higher fiber, hinting at niche but health-driven market.
-- ⚖️ Balanced cereals (moderate calories, low sugar, good fiber) score better in terms of consumer preference.
+[`cereal.csv`](cereal.csv) — **77 cereals × 16 columns** covering manufacturer (`mfr`), type (`C` cold / `H` hot), calories, sugar, fiber, protein, fat, sodium, potassium, vitamins, shelf, and consumer `rating` (0–100). See [Data Description.md](Data%20Description.md).
 
----
+## ✨ Key findings
 
-## 📁 Files & Structure
+- 🥄 **Sugar has the strongest negative link with rating** (**r = −0.76**), followed by **calories (r = −0.69)**, **fat (−0.41)**, and **sodium (−0.40)**.
+- 💪 **Fiber lifts rating the most** (**r = +0.58**), followed by **protein (+0.47)** and **potassium (+0.38)**.
+- 🏆 **Top 3 rated cereals:** *All-Bran with Extra Fiber* (**93.7**), *Shredded Wheat 'n'Bran* (**74.5**), and *Shredded Wheat spoon size* (**72.8**).
+- 🏷️ **Largest manufacturers:** **K (Kellogg's): 23** entries and **G (General Mills): 22** entries — together accounting for **58%** of the dataset.
+
+## 📊 Charts
+
+### Sugar vs consumer rating
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/sugar_vs_rating_dark.png"><img src="images/sugar_vs_rating.png" width="88%" alt="Scatter plot of sugar per serving vs cereal consumer rating"></picture></p>
+
+### Nutrient correlations with rating
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/nutrient_correlations_dark.png"><img src="images/nutrient_correlations.png" width="88%" alt="Pearson correlation of each nutrient with cereal rating"></picture></p>
+
+## 🚀 Run it
 
 ```bash
-Cereals-In-Depth-Analysis/
-│
-├── 📘 Cereals In Depth Analysis.ipynb     # Jupyter notebook with full analysis
-├── 📊 data/                               # Raw and processed datasets
-├── 📄 README.md                           # Project documentation (this file)
-└── 📸 images/                             # Visualizations and graphs used
+pip install -r ../requirements.txt
+jupyter notebook "Cereals In Depth Analysis.ipynb"
 ```
 
----
-
-## 🛠️ Tech Stack
-
-- **Python** 🐍
-- **Pandas**, **NumPy** for data wrangling
-- **Matplotlib**, **Seaborn** for visualization
-- **Jupyter Notebook** for interactive analysis
-
----
-
-## 🚀 Future Scope
-
-- Integrate machine learning to **predict cereal ratings** based on nutritional values.
-- Build a **Streamlit dashboard** for interactive filtering and comparison.
-- Enhance with **clustering** to categorize cereals into health segments.
-
----
-
-## 📬 Contact
-
-**Aviral Meharishi**  
-📧 [aviralmeharishi@gmail.com](mailto:aviralmeharishi@gmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/aviralmeharishi)  
-💻 [GitHub](https://github.com/aviralmeharishi)
-
----
-
-> _"Happy Analysing."_ 🍽️
-
-
-
-
-
+For all 17 explorations, see the [main README](../README.md).
