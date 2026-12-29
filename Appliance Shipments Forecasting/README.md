@@ -21,6 +21,16 @@
 - 🌤️ **Q2 is the busiest quarter** (about 4,670 on average) and Q4 is the quietest (about 4,250). The same pattern repeats every year, which is the seasonality.
 - 🧩 An additive decomposition with a period of 4 splits the series into a rising trend, a steady quarterly cycle and small leftover noise.
 
+## 📊 Charts
+
+### Quarterly shipments over time
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/shipments_series_dark.png"><img src="images/shipments_series.png" width="94%" alt="Quarterly appliance shipments 1985-1987 and 1998-1999"></picture></p>
+
+### Seasonality by quarter
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/seasonality_by_quarter_dark.png"><img src="images/seasonality_by_quarter.png" width="80%" alt="Average quarterly appliance shipments showing Q2 peak"></picture></p>
+
 ## 🛠️ What the notebook does
 
 1. Turns `Year` + `Quarter` into a proper date index.
