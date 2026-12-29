@@ -1,57 +1,49 @@
-# 🚀 Customer Data Analysis Project
-- This repository contains customer data that can be used to explore, analyze, and predict customer behavior. 📊 The dataset includes details about customers such as their demographics, financials, and membership activity.
+<div align="center">
 
-## 📁 Dataset Overview
-- The dataset has the following key columns:
+# 🏦 Bank Customer Churn: Case Study EDA
 
- 
-  - RowNumber	            Serial number of the row.
-  - CustomerId	          Unique identifier for each customer.
-  - Surname	              Customer's last name.
-  - CreditScore	          Customer's credit score (higher is better).
-  - Geography	            Country where the customer resides (France, Germany, Spain).
-  - Gender	              Customer's gender (Male/Female).
-  - Age	                  Age of the customer.
-  - Tenure	              Years the customer has been with the bank.
-  - Balance	              Customer's account balance.
-  - NumOfProducts	        Number of products the customer holds with the bank.
-  - HasCrCard	            Whether the customer owns a credit card (1 = Yes, 0 = No).
-  - IsActiveMember	      Whether the customer is an active bank member (1 = Yes, 0 = No).
-  - EstimatedSalary	      Customer's estimated salary.
-  - Exited	              Whether the customer has exited the bank (1 = Yes, 0 = No).
+**10,000 bank customers: who leaves, where churn concentrates, and why product count matters.**
 
-  
-## ✨ Features of the Dataset
-#### 🌍 Geographic Data: Includes customer location (France, Germany, Spain).
-#### 📈 Financial Metrics: Includes credit scores, balance, and estimated salary.
-#### 👥 Demographics: Age, gender, and tenure with the bank.
-#### 🔄 Behavioral Data: Tracks product usage, active membership, and credit card ownership.
-#### ❌ Exited Column: Indicates customer churn (important for predictive analysis).
+</div>
 
+---
 
-## 🎯 Use Cases
-- This dataset can be used for:
+## 🧾 The data
 
-  - Customer Churn Prediction: Build machine learning models to predict whether customers will leave the bank.
-  - Customer Segmentation: Segment customers based on geography, age, and balance.
-  - Behavior Analysis: Understand how tenure and active membership impact retention.
-  - Credit Risk Assessment: Explore the relationship between credit scores and financial products.
+[`Churn_Modelling.csv`](Churn_Modelling.csv) — **10,000 customers × 14 columns** covering credit score, geography (France, Germany, Spain), age, tenure, balance, number of products, active membership, and `Exited`.
 
-## 🛠️ Getting Started
-- Clone the repository:
-- bash
-- Copy code
-      - git clone https://github.com/your-repo-name.git
-- Load the dataset using your preferred tool (e.g., Python, Excel).
-- Start analyzing!
+- **Overall churn rate:** **20.37%** (**2,037** customers left).
+- **Average age:** **44.8** (churned) vs **37.4** (stayed).
 
-## 💡 Tools & Libraries
-- This data is compatible with tools like:
+## ✨ Key findings
 
-  - Python libraries: pandas, numpy, matplotlib, scikit-learn..
-  - Spreadsheet software: Microsoft Excel, Google Sheets.
+| Factor | Lowest Churn | Highest Churn |
+| :--- | :--- | :--- |
+| **Geography** | France: **16.2%** (n=5,014) | **Germany: 32.4%** (n=2,509) |
+| **Active membership** | Active: **14.3%** | **Inactive: 26.9%** |
+| **Products held** | 2 products: **7.6%** (n=4,590) | **3 products: 82.7%** · **4 products: 100.0%** |
 
+## 📊 Charts
 
-## 🤝 Contributing
-- We welcome contributions! Feel free to fork the repo and submit a pull request with your enhancements or analyses.
+### Geography & active membership
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/geography_activity_dark.png"><img src="images/geography_activity.png" width="96%" alt="Bank customer churn rate by country and active membership"></picture></p>
+
+Customers in **Germany** churn at **double the rate** of France or Spain (32.4% vs 16.2% / 16.7%). **Inactive members** are nearly **2× more likely** to leave than active members (26.9% vs 14.3%).
+
+### Churn by number of bank products
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/by_products_dark.png"><img src="images/by_products.png" width="84%" alt="Customer churn rate by number of bank products"></picture></p>
+
+Customers with **2 products** are the most loyal (**7.6%** churn). Holding **3 products** jumps churn to **82.7%** (n=266), and **all 60 customers with 4 products left** — a clear signal of product-fit or fee friction worth investigating.
+
+## 🚀 Run it
+
+```bash
+git clone https://github.com/aviralmeharishi/Data-Explorations.git
+cd "Data-Explorations/Customer Churn Case Study"
+pip install -r ../requirements.txt
+jupyter notebook "Customer Churn Case Study.ipynb"
+```
+
+See [Disclaimer.md](Disclaimer.md) and the [main README](../README.md).
