@@ -33,6 +33,17 @@ Overall, **17.8%** of the people in the survey report depression. But the rate c
 - Family history barely matters in this data, which is a surprising result.
 - A chi-square test found no link between profession and depression, so that column was dropped.
 
+
+## 📊 Charts
+
+### Pressure level: students vs working professionals
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pressure_comparison_dark.png"><img src="images/pressure_comparison.png" width="92%" alt="Depression rate by pressure level, students vs professionals"></picture></p>
+
+### Financial stress level
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/financial_stress_dark.png"><img src="images/financial_stress.png" width="86%" alt="Depression rate rises steadily with financial stress"></picture></p>
+
 > [!NOTE]
 > These are links in a survey, not causes. The data doesn't show whether pressure leads to depression or the other way round.
 
