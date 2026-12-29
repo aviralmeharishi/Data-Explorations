@@ -1,68 +1,45 @@
-# 🛒 Black Friday Sales Analysis
+<div align="center">
 
-📊 **Exploratory Data Analysis (EDA) on Black Friday Sales Dataset**  
+# 🛒 Black Friday Sales: EDA
 
-## 📌 Project Overview  
-This project involves an in-depth **Exploratory Data Analysis (EDA)** on a dataset related to Black Friday sales. The dataset contains customer demographics, product details, and purchase amounts. The goal is to derive meaningful insights and patterns that can help in understanding consumer behavior and trends.  
+**550,068 transactions totaling $5.10B: who spends the most, by age, gender, and city tier.**
 
----
-
-## 📂 Dataset Description  
-
-The dataset consists of multiple features related to customers and their purchasing behaviors. Below is the description of each column (a fuller version with value ranges is in [Data Description.md](Data%20Description.md)):  
-
-| Column Name  | Description  |
-|-------------|-------------|
-| **User_ID**  | Unique identifier for each customer  |
-| **Product_ID**  | Unique identifier for each product  |
-| **Gender**  | Gender of the customer (M/F)  |
-| **Age**  | Age group of the customer (e.g., 0-17, 18-25, etc.)  |
-| **Occupation**  | Occupation category of the customer  |
-| **City_Category**  | Category of the city (A, B, C) where the customer lives  |
-| **Stay_In_Current_City_Years**  | Number of years the customer has stayed in the current city  |
-| **Marital_Status**  | Marital status of the customer (0 = Single, 1 = Married)  |
-| **Product_Category_1, 2, 3**  | Categories of the products purchased by the customer  |
-| **Purchase**  | Purchase amount spent by the customer  |
+</div>
 
 ---
 
-## 🔎 Exploratory Data Analysis (EDA)  
+## 🧾 The data
 
-EDA was performed to understand the structure, trends, and insights of the dataset. The key steps taken during the analysis include:  
+[`Black Friday Sales.csv`](Black%20Friday%20Sales.csv) — **550,068 rows × 12 columns** covering customer demographics, city category (`A`/`B`/`C`), marital status, product categories, and `Purchase` amount (mean **$9,264**). See [Data Description.md](Data%20Description.md).
 
-✅ **Data Cleaning**: Handled missing values and formatted data for analysis.  
-✅ **Statistical Summary**: Analyzed mean, median, and distribution of numerical features.  
-✅ **Gender-based Analysis**: Compared purchasing patterns between male and female customers.  
-✅ **Age Group Trends**: Identified which age groups are the biggest spenders.  
-✅ **City-wise Spending**: Explored how purchases vary across different city categories.  
-✅ **Marital Status Impact**: Assessed whether marital status affects purchase behavior.  
-✅ **Product Category Insights**: Found top-selling product categories.  
+## ✨ Key findings
 
----
+| Metric | Value |
+| :--- | :--- |
+| Total purchase value | **$5.10B** (avg **$9,264** per transaction) |
+| Gender split of spend | **Men: 76.7%** · **Women: 23.3%** |
+| Top age group | **26–35: 39.9%** (**$2.03B**), followed by 36–45 (**20.1%**) |
+| Top city tier | **City B: $2.12B**, City C: **$1.66B**, City A: **$1.32B** |
 
-## 📈 Key Insights  
+## 📊 Charts
 
-📌 **Men tend to spend more than women on Black Friday.**  
-📌 **Customers aged 26-35 are the highest spenders.**  
-📌 **City Category B has the most purchases.**  
-📌 **Certain product categories contribute significantly to total sales.**  
+### Total spend by age group
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/spend_by_age_dark.png"><img src="images/spend_by_age.png" width="92%" alt="Black Friday total spend by age group"></picture></p>
 
-## 🛠️ Technologies Used  
+Shoppers aged **26–35** account for nearly **40% of all revenue ($2.03B)** — roughly double the next-largest age bracket (36–45, **$1.03B**).
 
-- Python 🐍  
-- Pandas 📊  
-- Matplotlib & Seaborn 📉  
-- Jupyter Notebook 📒  
+### Spend share by gender & city category
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/gender_city_dark.png"><img src="images/gender_city.png" width="96%" alt="Black Friday spend by gender and city category"></picture></p>
 
-## 📢 Conclusion  
+Men generate **76.7%** of total recorded spend (largely driven by higher transaction volume). **City Category B** leads revenue at **$2.12B**.
 
-This analysis provides valuable insights into Black Friday shopping behavior. The findings can help businesses optimize marketing strategies, product recommendations, and inventory planning.  
+## 🚀 Run it
 
-📧 Feel free to connect for discussions or collaborations!  
+```bash
+pip install -r ../requirements.txt
+jupyter notebook "Black Friday Sales.ipynb"
+```
 
-🚀 Happy Analyzing!  
-
+For all 17 explorations, see the [main README](../README.md).
