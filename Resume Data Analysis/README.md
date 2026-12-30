@@ -1,60 +1,40 @@
-# 🧠 Resume EDA & Scoring
+<div align="center">
 
-This project explores and analyzes resume data to uncover insights and prepare the foundation for intelligent **resume scoring** and **job-fit matching**. Its a **Classic Natural Language Processing (NLP) Based Problem**.
+# 📄 Resume Data Analysis: EDA
 
----
+**12,345 resumes analyzed: skill frequencies, education levels, and average job-fit score.**
 
-## 📌 Objectives
-
-- Understand the structure and quality of the dataset  
-- Perform EDA to identify trends and patterns  
-- Clean and preprocess text data from resumes  
-- Visualize skill frequency, domain distribution, and applicant trends  
-- Prepare for downstream ML tasks like job-role prediction or scoring
+</div>
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🧾 The data
 
-- **Python**
-- **Pandas**, **NumPy** – Data Manipulation  
-- **Matplotlib**, **Seaborn**, **Plotly** – Visualization  
-- **NLTK**, **re**, **scikit-learn** – Text Preprocessing & NLP  
+[`resume_dataset_raw.csv`](resume_dataset_raw.csv) — **12,345 rows × 9 columns** covering `skills`, `education`, `experience`, `certifications`, `past_roles`, `projects_count`, `resume_text`, and `job_fit_score` (mean **77.4**, median **77.7**). See [DataDescription.md](DataDescription.md).
 
----
+> **Honest note:** Skill counts (`3,255–3,407` each) and past-role counts (`2,254–2,384` each) are nearly uniform across the dataset, and `resume_text` contains placeholder text — this is a **synthetic benchmark dataset**, so patterns reflect how the data was generated rather than a real hiring market.
 
-## 📊 Key Highlights from EDA
+## ✨ Key findings
 
-- Extracted top skills and common job domains from free-text resume content  
-- Cleaned missing and inconsistent values  
-- Analyzed distributions of job categories, skillsets, and resume lengths  
-- Applied NLP to tokenize and normalize resume text  
+- 🎓 **Clear 10-point education step:** `PhD` (**83.7**, n=1,273) and `Master` (**83.2**, n=3,632) average nearly **10 points higher** on `job_fit_score` than `Bachelor` (**73.5**, n=6,153) and `High School` (**73.3**, n=1,287).
+- 🧰 **Top listed skills:** `SQL` (**3,407**), `Flask` (**3,399**), `GCP` (**3,396**), `Machine Learning` (**3,381**), `NLP` (**3,354**), and `Python` (**3,339**).
+- 💼 **Role balance:** `AI Researcher` (**2,384**), `Data Analyst` (**2,319**), `ML Engineer` (**2,304**), `Software Developer` (**2,300**), and `Data Scientist` (**2,254**).
 
----
+## 📊 Charts
 
-## 🔍 Sample Insights
+### Top 12 skills across 12,345 resumes
 
-- ✅ Most in-demand skills: `Python`, `SQL`, `Excel`, `Machine Learning`
-- 🏆 Top job roles: `Data Science`, `HR`, `Web Development`
-- 📉 Detected missing or poorly structured resumes for cleaning
-- 🔠 Word frequency and domain-specific terms identified using NLP
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/top_skills_dark.png"><img src="images/top_skills.png" width="92%" alt="Top 12 skills listed across 12,345 resumes"></picture></p>
 
----
+### Average job-fit score by education level
 
-## 🚀 Next Steps
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/job_fit_by_education_dark.png"><img src="images/job_fit_by_education.png" width="86%" alt="Average job-fit score by education level"></picture></p>
 
-- Feature engineering from resume content  
-- Model training for resume ranking / classification  
-- Web deployment using **Streamlit** or **Flask**
-
----
-
-## 📁 Project Structure
+## 🚀 Run it
 
 ```bash
-.
-├── Resume Data Analysis.ipynb        # Main notebook with EDA
-├── resume_dataset_raw.csv  # Dataset 
-├── Data Description                # Have Some Flavour of Data
-└── README.md               # Project overview and documentation
+pip install -r ../requirements.txt
+jupyter notebook "Resume Data Analysis.ipynb"
+```
 
+See [Disclaimer.md](Disclaimer.md) and the [main README](../README.md).
