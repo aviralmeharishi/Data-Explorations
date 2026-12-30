@@ -93,7 +93,7 @@ Scraped the Election Commission's results, stored them in SQLite, stopped the ru
 <a href="Zomato%20Case%20Study"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gallery/zomato_dark.png"><img src="assets/gallery/zomato.png" alt="Zomato Restaurants"></picture></a>
 
 **🍽️ [Zomato Restaurants](Zomato%20Case%20Study)**<br>
-<sub>55,000+ restaurants in 98 cities. Bangalore has the most, and North Indian is the most common cuisine.</sub>
+<sub>60,417 unique listings in 98 cities. Chennai has the most (2,612), and North Indian is the most common cuisine.</sub>
 
 </td>
 <td width="33%" valign="top">
