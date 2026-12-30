@@ -25,6 +25,16 @@
 - ⏱️ **Delay multicollinearity:** `Departure Delay` and `Arrival Delay` are **r = 0.96** correlated. Delays hurt satisfaction sharply once they cross ~7–10 minutes.
 - 💺 **Cabin & trip shape:** Ages **40–60** and longer flights are happier; dissatisfaction peaks near age **25** and on short-to-medium haul flights (500–1,000 miles).
 
+## 📈 Charts
+
+### Feature strength (Cramér's V)
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/cramers_v_dark.png"><img src="images/cramers_v.png" width="92%" alt="Cramer V effect size for airline satisfaction drivers"></picture></p>
+
+### Satisfaction rate by segment
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/segment_satisfaction_dark.png"><img src="images/segment_satisfaction.png" width="92%" alt="Airline satisfaction rate by passenger and trip segment"></picture></p>
+
 ## 📊 Top categorical drivers (Cramér's V)
 
 | Feature | Cramér's V | Strength |
