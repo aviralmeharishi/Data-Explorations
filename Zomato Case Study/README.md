@@ -1,76 +1,43 @@
-# 📊 Restaurant Data Analysis
+<div align="center">
 
-## 📄 Dataset Description
-This dataset contains restaurant-related information, including location details, cuisines, pricing, and customer ratings. Below is a brief description of each column:
+# 🍽️ Zomato Restaurants India: Case Study EDA
 
-| Column Name        | Description |
-|--------------------|-------------|
-| `res_id`          | Unique restaurant ID |
-| `name`            | Name of the restaurant |
-| `establishment`   | Type of establishment (e.g., Quick Bite, Casual Dining) |
-| `url`             | Restaurant's website URL |
-| `address`         | Physical address of the restaurant |
-| `city_id`         | Unique ID for the city |
-| `city`            | Name of the city |
-| `locality`        | Locality of the restaurant |
-| `latitude`        | Geographical latitude |
-| `longitude`       | Geographical longitude |
-| `zipcode`         | Postal code of the restaurant |
-| `country_id`      | Unique ID for the country |
-| `locality_v`      | Additional locality information |
-| `cuisines`        | Types of cuisines served |
-| `timings`         | Operating hours of the restaurant |
-| `average_c`       | Average cost for two people |
-| `price_range`     | Price range category |
-| `currency`        | Currency used for pricing |
-| `highlights`      | Special features of the restaurant (e.g., Delivery, Takeaway) |
-| `aggregate_rating`| Overall rating based on customer feedback |
-| `rating_text`     | Textual representation of the rating (e.g., Very Good, Excellent) |
-| `votes`           | Number of customer votes |
-| `photo_count`     | Number of photos available |
-| `opentable`       | Availability on OpenTable |
-| `delivery`        | Delivery service availability (1 = Yes, -1 = No) |
-| `takeaway`        | Takeaway service availability (1 = Yes, -1 = No) |
+**211,944 raw records deduplicated to 60,417 unique listings across 98 Indian cities.**
+
+</div>
 
 ---
 
-## 🧐 Exploratory Data Analysis (EDA)
+## 🧾 The data
 
-### ✅ Steps Performed
-1. **Descriptive Analysis**
-   - Summary statistics for numerical columns
-   - Distribution of ratings, price range, and votes
-   
-2. **Univariate Analysis**
-   - Histograms for numerical columns (e.g., `votes`, `average_c`)
-   - Count plots for categorical columns (e.g., `establishment`, `rating_text`)
+[`ZomatoRestaurantsIndia.csv.gz`](ZomatoRestaurantsIndia.csv.gz) — **211,944** raw rows containing **151,527 exact duplicates** → **60,417 unique listings** across **98 cities** and **3,731 localities** (`40,965` unique restaurant names).
 
-3. **Bivariate Analysis**
-   - Scatter plots between `average_c` and `votes`
-   - Box plots for `price_range` vs `aggregate_rating`
-   - Correlation heatmap for numerical variables
+- **Average aggregate rating:** **3.03 / 5**.
+- **Top rating text:** **Good** (`17,569` listings).
+- **Most frequent chain:** **Domino's Pizza** (`413` listings).
+- **Top cuisine string:** **North Indian** (`4,587`), followed by *Fast Food* (`2,137`) and *North Indian, Chinese* (`1,720`).
 
-4. **Insights Derived**
-   - Relationship between price range and customer ratings
-   - Most common cuisines and their popularity
-   - Distribution of restaurant types across localities
+## ✨ Key findings
 
----
+- 🏙️ **Chennai leads listings (`2,612`)**, ahead of **Mumbai (`2,538`)** and **Bangalore (`2,365`)**, followed by Pune (`1,911`) and New Delhi (`1,847`).
+- 🥡 **Quick Bites (`15,477`) and Casual Dining (`13,763`)** account for half of all listings with an establishment tag — far ahead of Cafés (`4,644`) and Fine Dining (`1,656`).
+- 💰 Higher `average_cost_for_two` and higher `votes` both correlate positively with `aggregate_rating`.
 
-## 📌 How to Use This Dataset
-- This dataset can be used for **recommendation systems**, **price optimization**, **customer sentiment analysis**, and **location-based insights**.
-- It is ideal for **machine learning models** predicting restaurant success based on various factors.
+## 📊 Charts
 
----
+### Top 10 cities by unique restaurant listings
 
-## 🔗 Repository Structure
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/top_cities_dark.png"><img src="images/top_cities.png" width="92%" alt="Top 10 Indian cities on Zomato by deduplicated listings"></picture></p>
 
-📂 Restaurant-Data-Analysis
-│-- 📄 README.md  (This file)
-│-- 📂 Data       (Contains the dataset files)
-│-- 📂 Notebooks  (Jupyter notebooks with EDA & visualizations)
-│-- 📂 Reports    (Generated reports & insights)
+### Most common restaurant formats
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/top_establishments_dark.png"><img src="images/top_establishments.png" width="92%" alt="Most common Zomato restaurant formats in India"></picture></p>
 
+## 🚀 Run it
 
-Happy analyzing! 🚀📊
+```bash
+pip install -r ../requirements.txt
+jupyter notebook "EDA - Case Study - Zomato Dataset.ipynb"
+```
+
+See [Disclaimer.md](Disclaimer.md) and the [main README](../README.md).
