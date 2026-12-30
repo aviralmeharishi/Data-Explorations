@@ -34,6 +34,16 @@ The dataset consists of the following columns:
 
 ---
 
+## 📊 Charts (from notebook outputs)
+
+### Mean item outlet sales by category
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/sales_by_item_type_dark.png"><img src="images/sales_by_item_type.png" width="92%" alt="Big Mart mean item outlet sales by category"></picture></p>
+
+### Product listings per category
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/listings_by_item_type_dark.png"><img src="images/listings_by_item_type.png" width="92%" alt="Big Mart product listings per category"></picture></p>
+
 ## 🛠 Steps Completed  
 
 ### 🔍 1. Exploratory Data Analysis (EDA)  
