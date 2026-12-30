@@ -24,6 +24,16 @@
 - 🔁 **Overlap to know:** `credit_score` and `interest_rate` correlate strongly at **r = −0.54**, and together load **0.70** each on PC1 (explaining **30.96%** of numeric variance; PC2 adds **20.15%**).
 - 🔇 **Near-zero standalone signal:** `loan_purpose` (V = **0.026**), `education_level` (V = **0.025**), `gender` (V = **0.007**), and `loan_amount` (**r ≈ 0.00**).
 
+## 📈 Charts
+
+### Feature strength against repayment (Cramér's V)
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/cramers_v_dark.png"><img src="images/cramers_v.png" width="92%" alt="Cramer V effect size for loan repayment predictors"></picture></p>
+
+### Repayment rate gap inside categorical features
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/repayment_gaps_dark.png"><img src="images/repayment_gaps.png" width="86%" alt="Max minus min repayment rate gap by categorical feature"></picture></p>
+
 ## 📊 Feature strength summary
 
 | Feature | Metric | Value | Signal |
